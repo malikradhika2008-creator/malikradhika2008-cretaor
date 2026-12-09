@@ -1,4 +1,4 @@
-# malikradhika2008-cretaor
+# malikradhika2008-creator
  Hi, I am Radhika Malik!
 
 #About Me
